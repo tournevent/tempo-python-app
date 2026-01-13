@@ -1,0 +1,13 @@
+# OpenTelemetry core dependencies
+opentelemetry-api==1.27.0
+opentelemetry-sdk==1.27.0
+
+# OTLP exporter for sending traces to Tempo
+opentelemetry-exporter-otlp-proto-http==1.27.0
+
+# Auto-instrumentation for common libraries
+opentelemetry-instrumentation-requests==0.48b0
+opentelemetry-instrumentation-flask==0.48b0
+
+# Optional: for automatic instrumentation
+opentelemetry-instrumentation==0.48b0
